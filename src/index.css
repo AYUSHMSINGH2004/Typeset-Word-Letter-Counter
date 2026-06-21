@@ -1,0 +1,66 @@
+:root {
+  --desk: #1b2430;
+  --console: #232e3d;
+  --console-border: rgba(237, 234, 228, 0.08);
+  --paper: #efede7;
+  --paper-line: rgba(27, 36, 48, 0.07);
+  --ink-text: #1f2430;
+  --ink-muted: #6e7280;
+  --desk-text: #edeae4;
+  --desk-muted: #9aa1ac;
+
+  --amber: #e0a23b;
+  --teal: #3fa9a4;
+  --rose: #c2685f;
+
+  --radius: 14px;
+  --shadow-paper: 0 18px 40px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.2);
+  --shadow-soft: 0 10px 24px rgba(0, 0, 0, 0.25);
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+[data-theme='light'] {
+  --desk: #e6e9ed;
+  --console: #ffffff;
+  --console-border: rgba(27, 36, 48, 0.08);
+  --paper: #fdfcf9;
+  --paper-line: rgba(27, 36, 48, 0.08);
+  --desk-text: #1b2430;
+  --desk-muted: #5b6270;
+  --shadow-paper: 0 16px 32px rgba(27, 36, 48, 0.12), 0 2px 4px rgba(27, 36, 48, 0.08);
+  --shadow-soft: 0 8px 18px rgba(27, 36, 48, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--desk);
+  font-family: var(--font-body);
+  color: var(--desk-text);
+  transition: background 0.35s ease, color 0.35s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+button {
+  font-family: var(--font-display);
+}
