@@ -48,7 +48,7 @@ No UI framework — every pixel is a custom design system built with CSS variabl
 ### Installation
 
 ```bash
-git clone https://github.com/AYUSHMSINGH2004/typeset.git
+git clone https://github.com/AYUSHMSINGH2004/Typeset-Word-Letter-Counter.git
 cd typeset
 npm install
 npm run dev
